@@ -1,115 +1,76 @@
 # Crisp
 
-A variant of the [Minimal](https://minimal.guide) theme for Obsidian,
-with a Velocity-style command palette and quick switcher, Codex-style
-light/dark layout palettes, and Finder-style task bullets.
+![Crisp theme preview](screenshot.png)
 
-Crisp keeps Minimal's structure, settings, and color schemes, and layers
-its own styling on top. It supports both light and dark mode and requires
-Obsidian 1.13.0 or later (`minAppVersion` in `manifest.json`).
+Crisp gives Obsidian a quiet, flat workspace designed to stay out of your way. Dark mode pairs a deep graphite editor with charcoal sidebars; light mode mirrors it with an off-white editor and cool-grey sidebars.
+
+Everyday overlays feel tighter and calmer: the command palette, quick switcher, and small popup dialogs share rounded corners, a subtle outline, smooth motion, a capped 10-row list, and no distracting clear button on desktop. Standard checkboxes are replaced with small Finder-style dots—red for open, orange for in progress, green for done.
+
+Built on top of [Minimal](https://minimal.guide), you still get its layout features, Style Settings controls, and support for popular plugins like Dataview, Kanban, Calendar, and Obsidian Git. (Crisp sets its own neutral workspace colors, so those stay consistent unless you tweak them.)
+
+## What you get
+
+### Balanced light & dark surfaces
+
+Flat, neutral palettes across the editor, sidebars, tab strip, titlebar, and elevated popups:
+
+| Surface | Dark | Light |
+| --- | --- | --- |
+| Main workspace | `#141414` | `#fafafa` |
+| Sidebars | `#1e1e1e` | `#eff0f2` |
+| Palettes & dialogs | `#181818` | `#f5f5f6` |
+| Borders | `#343434` | `#e0e0e0` |
+| Text | `#e6e6e6` | `#1a1a1a` |
+
+### Calmer command palette, quick switcher & dialogs
+
+* Rounded panels (`18px`) and rows (`8px`) with a subtle outline and hairline divider.
+* Smooth `140ms` entrance animation (automatically disabled when Minimal's **Disable animations** option is on).
+* Result list capped at 10 visible rows so tall lists stay tidy.
+* Quiet neutral highlight on the selected row instead of a bright accent bar.
+* Clear (`×`) button hidden on desktop.
+
+Desktop only (`body:not(.is-phone)`), leaving mobile dialogs untouched.
+
+### Finder-style task dots
+
+Standard square checkboxes are replaced in both Reading View and Live Preview:
+
+* **Red** (`#ff7b70`) — unchecked (`- [ ] task`)
+* **Orange** (`#ffba29`) — in progress (`- [/] task`)
+* **Green** (`#56fb6f`) — done (`- [x] task`)
+
+### Everything from Minimal
+
+Crisp keeps Minimal's layout helpers, Style Settings panels (Minimal, Minimal Cards, and Minimal Advanced Settings), cards/image grids/labeled nav, and compatibility styling for core and community plugins including Dataview, Calendar, Charts, Git, Hider, Kanban, Metatable, Minimal Theme Settings, Style Settings, and QuickAdd.
 
 ## Install
 
-1. Copy `manifest.json` and `theme.css` into your vault at
-   `.obsidian/themes/Crisp/`:
+### From Obsidian
 
-   ```text
-   <vault>/.obsidian/themes/Crisp/theme.css
-   <vault>/.obsidian/themes/Crisp/manifest.json
-   ```
+1. Open **Settings → Appearance → Themes → Manage**.
+2. Search for **Crisp**.
+3. Click **Install and use**.
 
-2. In Obsidian, open **Settings → Appearance** and select **Crisp** as
-   your theme.
+### Manual
 
-Installing the Style Settings plugin is recommended: Crisp ships
-Minimal's `@settings` blocks, so its
-options appear in the Style Settings panel.
+1. Download `manifest.json` and `theme.css` from the latest release into `<vault>/.obsidian/themes/Crisp/`.
+2. Open **Settings → Appearance** and select **Crisp**.
 
-## Customizations on top of Minimal
+Requires Obsidian **1.13.0** or later.
 
-### Command palette & quick switcher
+## Customization
 
-Panel design and animations adapted from the
-[Velocity theme](https://github.com/Gonzalo-D-Sales/obsidian-velocity)
-by Floodlight, restyled to use Minimal's own semantic color variables so
-every Minimal color scheme keeps working:
-
-- Scale-and-fade entrance animation (140ms) for the palette, the result
-  list, and small popup modals (new file, rename, confirmations).
-- 18px panel radius, 8px result-row radius, hairline divider under the
-  input, and a result list capped at 10 visible rows.
-- Quiet hover-style selection highlight on the active result.
-- The circular clear (×) button is hidden on desktop.
-- Desktop only (`body:not(.is-phone)`); respects Minimal's
-  "Disable animations" setting.
-
-Tune it via the `--vl-*` custom properties at the top of the section
-(`--vl-palette-duration`, `--vl-palette-radius`, `--vl-suggestion-radius`,
-`--vl-palette-divider`, …).
-
-### Codex-style layout palettes
-
-Fixed light/dark surface palettes applied after the Minimal color
-schemes, giving a flat, neutral workspace:
-
-|                | Dark       | Light      |
-| -------------- | ---------- | ---------- |
-| Main workspace | `#141414`  | `#fafafa`  |
-| Sidebars       | `#1e1e1e`  | `#eff0f2`  |
-| Borders        | `#343434`  | `#e0e0e0`  |
-| Text (normal)  | `#e6e6e6`  | `#1a1a1a`  |
-
-Sidebars, the editor, the tab strip, and the titlebar are matched to
-these surfaces in both modes, and command palette / popup modals get
-matching elevated surfaces (`#181818` dark, `#f5f5f6` light). To tweak,
-edit the `--codex-bg-main` / `--codex-bg-sidebar` variables and the
-hardcoded hex values in the `.theme-dark` / `.theme-light` blocks near
-the end of `theme.css`.
-
-### Finder-style task bullets
-
-Obsidian's square checkboxes are replaced with small colored bullets
-in reading view and live preview:
-
-- **Red** (`#ff7b70`) — unchecked (`- [ ] task`)
-- **Orange** (`#ffba29`) — in progress (`- [/] task`)
-- **Green** (`#56fb6f`) — done (`- [x] task`)
-
-## Inherited from Minimal
-
-Everything else is Minimal, including:
-
-- Style Settings integration (Minimal, Minimal Cards, and Minimal
-  Advanced Settings panels) for colors, fonts, headings, tables,
-  sidebars, ribbon, tabs, and more.
-- Built-in color schemes: Atom, ayu, Catppuccin, Dracula, Eink,
-  Everforest, Flexoki, Gruvbox, macOS, Nord, Notion, Rosé Pine,
-  Solarized, and Things, each with light/dark variants.
-- Cards and list-cards snippets, image grid, labeled navigation,
-  colorful window frame / headings / active states, focus mode,
-  table helper classes, custom checklist icons, and progress bar
-  coloring.
-
-Compatibility declared in the theme's `@plugins` block includes the
-core plugins (backlink, command palette, daily notes, file explorer,
-global search, graph, outline, page preview, publish, random note,
-search, switcher, sync, tag pane, word count) and the community
-plugins Dataview, Calendar, Charts, Git, Hider, Kanban, Metatable,
-Minimal Theme Settings, Style Settings, and QuickAdd.
+* Install the **Style Settings** plugin to adjust Minimal's typography, spacing, layout, and card options.
+* To tweak Crisp's palette colors or overlay styling directly, adjust the `--codex-bg-main` / `--codex-bg-sidebar` and `--vl-*` variables near the end of `theme.css`.
 
 ## Credits
 
-- Based on **Minimal** by Steph Ango (@kepano),
-  MIT License, Copyright 2020–2026 Steph Ango. See the header comments
-  in `theme.css`.
-- Bundled color scheme definitions remain under their respective
-  authors' MIT licenses, as noted in `theme.css` (ayu, Catppuccin,
-  Dracula, Everforest, Flexoki, Gruvbox, Nord, Rosé Pine, Solarized).
-- Crisp: Nils Lindner.
+* **[Minimal](https://github.com/kepano/obsidian-minimal)** by Steph Ango (@kepano) — MIT License.
+* **[Velocity](https://github.com/Gonzalo-D-Sales/obsidian-velocity)** by Floodlight — GPL-3.0 (command palette and quick switcher design and animations).
+* Bundled color scheme definitions remain under their respective MIT licenses (see [NOTICE](NOTICE)).
+* **Crisp** by Nils Lindner.
 
 ## License
 
-This repository is licensed under the [GNU General Public License v3.0](LICENSE)
-because it incorporates CSS adapted from Velocity (GPL-3.0). The underlying
-Minimal theme and bundled color schemes retain their original MIT license
-notices in `theme.css`.
+This repository is licensed under the [GNU General Public License v3.0](LICENSE) because it incorporates CSS adapted from Velocity (GPL-3.0). Full third-party notices and the MIT License text for Minimal and bundled color schemes are included in [NOTICE](NOTICE).
