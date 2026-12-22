@@ -6827,11 +6827,15 @@ body:not(.is-phone) .prompt-results {
 /* Match the open right sidebar header to the dark workspace. */
 body.theme-dark .workspace .mod-right-split .workspace-tab-header-container,
 body.theme-dark .workspace .mod-right-split .sidebar-toggle-button.mod-right {
+  --sidebar-tab-container-background: var(--codex-bg-main);
+  --tab-container-background: var(--codex-bg-main);
   background-color: var(--codex-bg-main);
 }
 
 /* Blend the collapsed right sidebar toggle into the main tab strip. */
 body.theme-dark .workspace:not(.is-right-sidedock-open) .sidebar-toggle-button.mod-right {
+  --sidebar-tab-container-background: var(--codex-bg-main);
+  --tab-container-background: var(--codex-bg-main);
   background-color: var(--codex-bg-main);
 }
 
@@ -6904,11 +6908,15 @@ body.theme-dark .workspace:not(.is-right-sidedock-open) .sidebar-toggle-button.m
 /* Match the open right sidebar header to the main workspace. */
 body.theme-light .workspace .mod-right-split .workspace-tab-header-container,
 body.theme-light .workspace .mod-right-split .sidebar-toggle-button.mod-right {
+  --sidebar-tab-container-background: var(--codex-bg-main);
+  --tab-container-background: var(--codex-bg-main);
   background-color: var(--codex-bg-main);
 }
 
 /* Blend the collapsed right sidebar toggle into the main tab strip. */
 body.theme-light .workspace:not(.is-right-sidedock-open) .sidebar-toggle-button.mod-right {
+  --sidebar-tab-container-background: var(--codex-bg-main);
+  --tab-container-background: var(--codex-bg-main);
   background-color: var(--codex-bg-main);
 }
 
