@@ -6558,7 +6558,8 @@ https://ethanschoonover.com/solarized/
    Command palette and quick switcher
 
    Panel design and animations adapted from the Velocity theme
-   (https://github.com/Gonzalo-D-Sales/obsidian-velocity) by Floodlight.
+   (https://github.com/Gonzalo-D-Sales/obsidian-velocity) by Floodlight
+   (GPL-3.0).
 
    Colors are not copied: every color comes from Minimal's own semantic
    variables, so all Minimal color schemes keep working unchanged.
@@ -6567,9 +6568,9 @@ https://ethanschoonover.com/solarized/
 body {
   /* Layout tokens, scoped so nothing outside the panel is affected */
   --vl-ease-out: cubic-bezier(0.3, 0.75, 0, 1);
-  --vl-palette-duration: 140ms; /* was: var(--anim-duration-moderate, 200ms) */
-  --vl-palette-radius: 18px; /* was: 14px / 24px */
-  --vl-suggestion-radius: 8px; /* was: 6px / 10px */
+  --vl-palette-duration: 140ms;
+  --vl-palette-radius: 18px;
+  --vl-suggestion-radius: 8px;
   --vl-palette-divider: var(--background-modifier-border);
 }
 
@@ -6577,7 +6578,7 @@ body {
 @keyframes vl-palette-in {
   from {
     opacity: 0;
-    transform: scale(1.015); /* was: 1.03125 */
+    transform: scale(1.015);
   }
 }
 
@@ -6596,23 +6597,23 @@ body:not(.is-phone) .prompt {
   box-shadow: var(--shadow-l, var(--shadow-s));
   border-radius: var(--vl-palette-radius);
   font-weight: var(--normal-weight, 400);
-  margin-block: 12vh; /* was: 15vh */
+  margin-block: 12vh;
   top: 0;
   --prompt-border-width: 0;
-  --prompt-input-height: 30px; /* was: 34px */
+  --prompt-input-height: 30px;
 }
 
 /* Elevated dark surface — between #141414 editor and #1e1e1e sidebar */
 body.theme-dark:not(.is-phone) .prompt,
 body.theme-dark:not(.is-phone) .modal:not(.mod-settings):not(.mod-community-modal):not(.mod-publish) {
-  background-color: #181818; /* was: var(--codex-bg-sidebar) (#1e1e1e) */
+  background-color: #181818;
   border: 1px solid #3a3a3a;
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06), 0 18px 40px rgba(0, 0, 0, 0.55);
 }
 
 /* White outline for command palette & quick switcher — tweak alpha or remove to revert */
 body.theme-dark:not(.is-phone) .prompt {
-  border: 1px solid rgba(255, 255, 255, 0.3); /* was: #3a3a3a */
+  border: 1px solid rgba(255, 255, 255, 0.3);
 }
 
 /* Match small popup modals (new file, rename, confirmations) to the palette design */
@@ -6624,13 +6625,13 @@ body:not(.is-phone) .modal:not(.mod-settings):not(.mod-community-modal):not(.mod
 
 body.theme-dark:not(.is-phone) .modal:not(.mod-settings):not(.mod-community-modal):not(.mod-publish) input[type="text"],
 body.theme-dark:not(.is-phone) .modal:not(.mod-settings):not(.mod-community-modal):not(.mod-publish) input[type="search"] {
-  background-color: var(--codex-bg-main); /* was: #1e1e1e */
+  background-color: var(--codex-bg-main);
   border: 1px solid #3a3a3a;
   border-radius: var(--vl-suggestion-radius);
 }
 
 .theme-dark .prompt .suggestion-item.is-selected {
-  background-color: #262626; /* was: #2c2c2c */
+  background-color: #262626;
 }
 
 /* Input row, with a hairline divider under it */
@@ -6639,7 +6640,7 @@ body:not(.is-phone) .prompt-input-container {
   position: relative;
   z-index: 1;
   justify-content: center;
-  padding: 4px 12px 0 12px; /* was: 7px 16px 0 16px */
+  padding: 4px 12px 0 12px;
 }
 
 /* Hide the bright circular X button on desktop — remove to restore */
@@ -6651,8 +6652,8 @@ body:not(.is-phone) .prompt-input-container::after {
   content: "";
   position: absolute;
   bottom: 0;
-  width: calc(100% - 24px); /* was: calc(100% - 36px) */
-  height: 1px; /* was: 2px */
+  width: calc(100% - 24px);
+  height: 1px;
   border-radius: var(--vl-palette-radius);
   background-color: var(--vl-palette-divider);
   pointer-events: none;
@@ -6666,9 +6667,9 @@ input.prompt-input:hover {
   background-color: transparent;
   border: 0;
   box-shadow: none;
-  font-size: 15px; /* was: 18px */
+  font-size: 15px;
   text-indent: 1px;
-  padding-inline: 8px; /* was: 10px */
+  padding-inline: 8px;
 }
 
 input.prompt-input::placeholder {
@@ -6680,8 +6681,8 @@ input.prompt-input::placeholder {
 
 body:not(.is-phone) .prompt-results {
   animation: var(--vl-palette-duration) var(--vl-ease-out) vl-suggestions-in;
-  padding-block: 6px; /* was: padding-block-start: 10px */
-  padding-inline: 8px; /* was: 14px */
+  padding-block: 6px;
+  padding-inline: 8px;
   max-height: 332px;
   overflow-y: auto;
   scroll-behavior: smooth;
@@ -6698,8 +6699,8 @@ body:not(.is-phone) .prompt-results {
   color: var(--text-normal);
   min-height: 32px;
   line-height: 20px;
-  padding-block: 6px; /* was: 10px */
-  padding-inline: 10px 8px; /* was: 14px 10px */
+  padding-block: 6px;
+  padding-inline: 10px 8px;
   display: flex;
   align-items: center;
 }
@@ -6735,19 +6736,19 @@ body:not(.is-phone) .prompt-results {
 
 /* Quiet selection highlight — revert to --interactive-accent / --text-on-accent if preferred */
 .prompt .suggestion-item.is-selected {
-  background-color: var(--background-modifier-hover); /* was: var(--interactive-accent) */
+  background-color: var(--background-modifier-hover);
   border-radius: var(--vl-suggestion-radius);
-  box-shadow: none; /* was: var(--shadow-s) */
-  color: var(--text-normal); /* was: var(--text-on-accent) */
-  --icon-color: var(--text-normal); /* was: var(--text-on-accent) */
-  --text-accent: var(--text-normal); /* was: var(--text-on-accent) */
-  --text-faint: var(--text-muted); /* was: var(--text-on-accent) */
-  --text-muted: var(--text-muted); /* was: var(--text-on-accent) */
+  box-shadow: none;
+  color: var(--text-normal);
+  --icon-color: var(--text-normal);
+  --text-accent: var(--text-normal);
+  --text-faint: var(--text-muted);
+  --text-muted: var(--text-muted);
 }
 
 .prompt .suggestion-item.is-selected .suggestion-hotkey {
   background-color: transparent;
-  color: var(--text-muted); /* was: var(--text-on-accent) */
+  color: var(--text-muted);
 }
 
 /* Footer hints */
@@ -6773,9 +6774,9 @@ body:not(.is-phone) .prompt-results {
 
 .theme-dark {
   /* Main workspace — revert to #191919 if too dark */
-  --codex-bg-main: #141414; /* was: #191919 */
+  --codex-bg-main: #141414;
   /* Sidebars — revert to #242424 if too dark */
-  --codex-bg-sidebar: #1e1e1e; /* was: #242424 */
+  --codex-bg-sidebar: #1e1e1e;
   --background-primary: var(--codex-bg-main);
   --background-primary-alt: #202020;
   --background-secondary: var(--codex-bg-sidebar);
