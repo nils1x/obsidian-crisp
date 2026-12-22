@@ -6668,8 +6668,7 @@ input.prompt-input:hover {
   border: 0;
   box-shadow: none;
   font-size: 15px;
-  text-indent: 1px;
-  padding-inline: 8px;
+  padding-inline: 9px 8px;
 }
 
 input.prompt-input::placeholder {
@@ -6717,7 +6716,7 @@ body:not(.is-phone) .prompt-results {
 }
 
 .prompt .suggestion-item .suggestion-title > .suggestion-highlight {
-  display: contents;
+  display: inline;
 }
 
 .prompt .suggestion-prefix {
@@ -6826,14 +6825,14 @@ body:not(.is-phone) .prompt-results {
 }
 
 /* Match the open right sidebar header to the dark workspace. */
-.theme-dark .mod-right-split .workspace-tab-header-container,
-.theme-dark .mod-right-split .sidebar-toggle-button.mod-right {
-  background-color: var(--codex-bg-main) !important;
+body.theme-dark .workspace .mod-right-split .workspace-tab-header-container,
+body.theme-dark .workspace .mod-right-split .sidebar-toggle-button.mod-right {
+  background-color: var(--codex-bg-main);
 }
 
 /* Blend the collapsed right sidebar toggle into the main tab strip. */
-.theme-dark .workspace:not(.is-right-sidedock-open) .sidebar-toggle-button.mod-right {
-  background-color: var(--codex-bg-main) !important;
+body.theme-dark .workspace:not(.is-right-sidedock-open) .sidebar-toggle-button.mod-right {
+  background-color: var(--codex-bg-main);
 }
 
 /* Slightly lighter sidebar text. */
@@ -6903,14 +6902,14 @@ body:not(.is-phone) .prompt-results {
 }
 
 /* Match the open right sidebar header to the main workspace. */
-.theme-light .mod-right-split .workspace-tab-header-container,
-.theme-light .mod-right-split .sidebar-toggle-button.mod-right {
-  background-color: var(--codex-bg-main) !important;
+body.theme-light .workspace .mod-right-split .workspace-tab-header-container,
+body.theme-light .workspace .mod-right-split .sidebar-toggle-button.mod-right {
+  background-color: var(--codex-bg-main);
 }
 
 /* Blend the collapsed right sidebar toggle into the main tab strip. */
-.theme-light .workspace:not(.is-right-sidedock-open) .sidebar-toggle-button.mod-right {
-  background-color: var(--codex-bg-main) !important;
+body.theme-light .workspace:not(.is-right-sidedock-open) .sidebar-toggle-button.mod-right {
+  background-color: var(--codex-bg-main);
 }
 
 /* Slightly softer sidebar text. */
