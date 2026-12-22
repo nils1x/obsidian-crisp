@@ -102,7 +102,6 @@ Minimal Theme Settings, Style Settings, and QuickAdd.
 - Based on **Minimal** by Steph Ango (@kepano),
   MIT License, Copyright 2020–2026 Steph Ango. See the header comments
   in `theme.css`.
-- Command palette design adapted from the [Velocity](https://github.com/Gonzalo-D-Sales/obsidian-velocity) theme by Floodlight (GPL-3.0).
 - Bundled color scheme definitions remain under their respective
   authors' MIT licenses, as noted in `theme.css` (ayu, Catppuccin,
   Dracula, Everforest, Flexoki, Gruvbox, Nord, Rosé Pine, Solarized).
